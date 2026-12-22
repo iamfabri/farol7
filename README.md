@@ -4,7 +4,7 @@ Landing page oficial de **Farol VII**, um jogo narrativo 2D em desenvolvimento p
 
 > Uma história sobre lembrar, e ser lembrado.
 
-- Site: https://fab1471.github.io/farol7/
+- Site: https://iamfabri.com/farol7/
 - Canal de games (devlogs): https://www.youtube.com/@initfabri
 - Mais projetos: https://iamfabri.com
 
@@ -16,4 +16,4 @@ Landing page oficial de **Farol VII**, um jogo narrativo 2D em desenvolvimento p
 
 O jogo *Farol VII: While We Are Remembered*, seus personagens (incluindo Lira), história, textos, arte, trailer e o código desta página são obra de Fabri. Este repositório é público apenas para hospedar o site; **não** há licença de uso, cópia, modificação ou redistribuição. Veja [LICENSE](LICENSE).
 
-Músicas e efeitos sonoros do trailer: YouTube Audio Library e bibliotecas livres, usados conforme suas licenças.
+Som do trailer: do próprio jogo. Músicas e efeitos do teaser: YouTube Audio Library e bibliotecas livres, usados conforme suas licenças.
